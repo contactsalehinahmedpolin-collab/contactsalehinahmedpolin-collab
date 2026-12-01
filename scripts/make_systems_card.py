@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """
 make_systems_card.py
-Renders the "Systems Built & Production Infrastructure" Terminal Card as an animated SVG:
+Renders the "Systems Built &amp; Production Infrastructure" Terminal Card as an animated SVG:
 - 6 Production Systems:
-  1. SAPPHIRE SUPER BRAIN (Autonomous Multi-Agent Lead Scoring & State Machine)
-  2. JINNY SL TELEGRAM BOT (Reactive Control Room & Webhook CRM Relay)
+  1. SAPPHIRE SUPER BRAIN (Autonomous Multi-Agent Lead Scoring &amp; State Machine)
+  2. JINNY SL TELEGRAM BOT (Reactive Control Room &amp; Webhook CRM Relay)
   3. OPENBOT CLUSTER (10-Node 24/7 Autonomous Brand OS)
   4. GUANGDONG SOURCING WEDGE (Factory-Direct Dongguan/Shenzhen Manufacturing)
-  5. DTC PROFIT SPRINT (Direct-Response CRO, VSL Funnels & Retention Loops)
-  6. TRI-SEARCH SEO/GEO/AEO (Knowledge Graph & AI Engine Dominance Radar)
-- Animated staggered card fade-in & flowing status indicators
+  5. DTC PROFIT SPRINT (Direct-Response CRO, VSL Funnels &amp; Retention Loops)
+  6. TRI-SEARCH SEO/GEO/AEO (Knowledge Graph &amp; AI Engine Dominance Radar)
+- Animated staggered card fade-in &amp; flowing status indicators
 - Width: 860px, Height: 300px
 
 Output: systems-card.svg
@@ -94,50 +94,50 @@ def render():
 
     systems = [
         {
-            "name": "🧠 SAPPHIRE BRAIN",
-            "tag": "MULTI-AGENT OS",
-            "desc": "Autonomous lead scoring, ICP queue & state machine",
-            "stat": "105+ Leads • Every 4h Sync",
+            "name": "SAPPHIRE OS",
+            "tag": "NODE 24 + SQLITE",
+            "desc": "Dependency-free company OS with RBAC &amp; SSE pulse",
+            "stat": "Zero npm deps • Full test suite",
             "color": PURPLE,
             "delay": 0.08,
         },
         {
-            "name": "⚡ JINNY SL TELEGRAM",
-            "tag": "BOT CONTROL ROOM",
-            "desc": "Realtime command center, CRM webhooks & relays",
-            "stat": "10 Inboxes • 116+ Sends Live",
+            "name": "APPROVAL GATE",
+            "tag": "ZERO-TRUST UI",
+            "desc": "Loopback token + 6-digit PIN gate for AI outbound",
+            "stat": "HMAC sessions • Stdlib Python",
             "color": CYAN,
             "delay": 0.14,
         },
         {
-            "name": "🤖 OPENBOT CLUSTER",
-            "tag": "10-NODE AGENTS",
-            "desc": "Money Maker, Intel, Art Machine & Revenue Engine",
-            "stat": "24/7 Asynchronous Mesh",
+            "name": "OUTREACH QA",
+            "tag": "QUALITY GATES",
+            "desc": "Copy compliance validator, dedupe &amp; lane pacing",
+            "stat": "Circuit breaker • Dry-run default",
             "color": GREEN,
             "delay": 0.20,
         },
         {
-            "name": "🏭 GUANGDONG WEDGE",
-            "tag": "SUPPLY CHAIN COGS",
-            "desc": "Factory-direct sourcing across Shenzhen & Dongguan",
-            "stat": "30% - 50% COGS Slashed",
+            "name": "LEAD ENGINE",
+            "tag": "VERIFICATION",
+            "desc": "Catch-all domain probing &amp; buffer runway engine",
+            "stat": "Multi-stage dedupe • CLI status",
             "color": GOLD,
             "delay": 0.26,
         },
         {
-            "name": "📈 DTC PROFIT SPRINT",
-            "tag": "D2C REVENUE ENGINE",
-            "desc": "Direct-response funnels, mobile drawers & VSLs",
-            "stat": "60+ Stores Audited",
+            "name": "JINI TELEMETRY",
+            "tag": "KPI BRIDGE",
+            "desc": "Multi-source SQLite ops &amp; KPI executive briefs",
+            "stat": "Zero fabrication • Live probes",
             "color": PINK,
             "delay": 0.32,
         },
         {
-            "name": "🎯 TRI-SEARCH ENGINE",
-            "tag": "SEO / GEO / AEO",
-            "desc": "Entity Knowledge Graph & AI Engine Pos-0 Dominance",
-            "stat": "Google • Perplexity • GPT",
+            "name": "PROFIT SPRINT",
+            "tag": "DTC UNIT MATH",
+            "desc": "China sourcing COGS wedge &amp; break-even ROAS CLI",
+            "stat": "Tested Python CLI • JSON export",
             "color": ACCENT,
             "delay": 0.38,
         },

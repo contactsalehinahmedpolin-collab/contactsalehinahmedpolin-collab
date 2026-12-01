@@ -1,0 +1,42 @@
+name: Update Sapphire Profile OS
+
+# Refreshes live contribution heatmap, stats card, and neofetch repo count daily.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Fetch real GitHub contributions & repo count
+        run: python scripts/fetch_contributions.py
+
+      - name: Render animated heatmap, stats card & neofetch card
+        run: |
+          python scripts/render_heatmap_svg.py
+          python scripts/render_stats_svg.py
+          python scripts/make_info_card.py
+
+      - name: Commit updated SVG assets
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh live profile telemetry SVGs [skip ci]"
+          file_pattern: "data/contributions.json contrib-heatmap.svg stats.svg neofetch-card.svg"

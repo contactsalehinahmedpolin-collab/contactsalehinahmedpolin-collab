@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
 build_all.py
-One-command builder for the complete animated GitHub profile suite:
-1. Fetches contribution statistics
-2. Renders 53-week animated contribution heatmap SVG
-3. Renders animated self-typing monochrome ASCII portrait SVG
-4. Renders animated Neofetch system specifications card SVG
-5. Renders animated Multi-Agent Swarm Telemetry HUD SVG
+One-command builder for Salehin Ahmed Polin's animated GitHub Profile OS:
+1. Fetches real GitHub contributions & public repo count
+2. Renders animated 53-week contribution heatmap SVG
+3. Renders animated live GitHub stats & 12-month commit velocity SVG
+4. Renders animated Neofetch founder specs card SVG
+5. Renders AI Swarm Telemetry HUD & Production Systems cards
 """
 import os
 import subprocess
@@ -16,18 +16,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PYTHON = sys.executable
 
 SCRIPTS = [
-    ("fetch_contributions.py", "Fetching GitHub contribution data"),
+    ("fetch_contributions.py", "Fetching live GitHub contribution & profile stats"),
     ("render_heatmap_svg.py", "Generating animated contribution heatmap SVG"),
-    ("make_ascii_svg.py", "Generating self-typing ASCII portrait SVG"),
-    ("make_info_card.py", "Generating Neofetch system card SVG"),
+    ("render_stats_svg.py", "Generating live telemetry stats & monthly velocity SVG"),
+    ("make_info_card.py", "Generating Neofetch founder specs card SVG"),
     ("make_mesh_card.py", "Generating AI Swarm Telemetry HUD SVG"),
-    ("make_systems_card.py", "Generating Systems Built & Production Card SVG"),
+    ("make_systems_card.py", "Generating Systems Built HUD SVG"),
 ]
 
 
 def run_pipeline():
     print("=" * 65)
-    print("⚡ SAPPHIRE PROFILE ENGINE · FULL ART SUITE COMPILER")
+    print("⚡ SAPPHIRE PROFILE OS · FULL ART SUITE COMPILER")
     print("=" * 65)
 
     for script_name, desc in SCRIPTS:
@@ -45,13 +45,6 @@ def run_pipeline():
     print("\n" + "=" * 65)
     print("🎉 ALL PROFILE ASSETS COMPILED SUCCESSFULLY!")
     print("=" * 65)
-
-    root_dir = os.path.join(HERE, "..")
-    svgs = [f for f in os.listdir(root_dir) if f.endswith(".svg")]
-    for s in sorted(svgs):
-        sp = os.path.join(root_dir, s)
-        sz = os.path.getsize(sp)
-        print(f"  • {s.ljust(24)} -> {sz / 1024:.1f} KB")
 
 
 if __name__ == "__main__":
