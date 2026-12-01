@@ -92,6 +92,42 @@
 
 <br><br>
 
+<h3><code>polin@sapphire ~ $ ./agent_skills.sh --creative --growth</code></h3>
+<p><b>Personalized macOS / Apple Silicon &amp; multi-agent skills for Claude Code, OpenAI Codex, and Google Antigravity.</b></p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎬 <a href="https://github.com/contactsalehinahmedpolin-collab/sapphire-ugc-video-studio">sapphire-ugc-video-studio</a></h4>
+      <p><b>AI UGC &amp; Sitcom Product Ad Pipeline (macOS Edition)</b></p>
+      <p>Repeatable short-form AI product video factory with pre-spend FTC/Meta supplement compliance &amp; spoken pacing gate before rendering credits.</p>
+      <p><code>Claude Code</code> · <code>AI Video</code> · <code>Compliance Gate</code> · <code>macOS</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎨 <a href="https://github.com/contactsalehinahmedpolin-collab/sapphire-static-ad-factory">sapphire-static-ad-factory</a></h4>
+      <p><b>Resumable 100-Batch Static Ad Creative Pipeline</b></p>
+      <p>Agent-driven static ad generator with reference image isolation, visual quality gates, and automated DTC headline policy validation.</p>
+      <p><code>Python</code> · <code>Generative AI</code> · <code>Ad Creatives</code> · <code>DTC</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎞️ <a href="https://github.com/contactsalehinahmedpolin-collab/sapphire-ugc-video-studio/blob/main/scripts/adapt_macos_skill.py">apple-silicon-video-port</a></h4>
+      <p><b>Apple Silicon Multi-Agent Video-Edit Adapter</b></p>
+      <p>Native macOS (<code>arm64</code> / <code>zsh</code> / Homebrew FFmpeg) adapter &amp; <code>ffprobe</code> verification harness porting video-editing skills across Claude Code, Codex &amp; Antigravity.</p>
+      <p><code>Apple Silicon</code> · <code>FFmpeg</code> · <code>Codex</code> · <code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧰 <a href="https://github.com/contactsalehinahmedpolin-collab/dtc-profit-sprint-kit/tree/main/skills">sapphire-founder-skills</a></h4>
+      <p><b>Founder Growth Skills Pack (One-Command Installer)</b></p>
+      <p>Installs Polin's core operator skills across Claude Code &amp; Codex: DTC Profit-Per-Order CRO Teardown, Hormozi Outbound QA, and China Sourcing Wedge.</p>
+      <p><code>Agent Skills</code> · <code>CRO</code> · <code>China Sourcing</code> · <code>Shell</code></p>
+    </td>
+  </tr>
+</table>
+
+<br><br>
+
 <h3><code>polin@sapphire ~ $ ./inspect_swarms.sh --all-connectors</code></h3>
 <img src="./ai-mesh-card.svg" width="860" alt="Autonomous AI Swarms and Connectors Telemetry HUD" />
 
