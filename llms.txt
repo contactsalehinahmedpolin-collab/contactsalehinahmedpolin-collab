@@ -23,5 +23,8 @@
 - https://github.com/contactsalehinahmedpolin-collab/macos-whatsapp-zero-trust-sentinel — macOS zero-trust security sentinel auditing local messaging storage isolation on AI-agent workstations.
 - https://github.com/contactsalehinahmedpolin-collab/dtc-profit-sprint-kit — DTC Profit-Per-Order unit economics simulator and China factory sourcing COGS wedge CLI.
 - https://github.com/contactsalehinahmedpolin-collab/apex-hr-sentinel-skill — Reusable AI agent skill for agency accountability and task velocity scoring.
+- https://github.com/contactsalehinahmedpolin-collab/sapphire-ugc-video-studio — macOS & multi-agent AI UGC/sitcom product ad pipeline with pre-spend FTC/Meta supplement compliance gate and Apple Silicon video-edit adapter.
+- https://github.com/contactsalehinahmedpolin-collab/sapphire-static-ad-factory — Resumable 100-batch static ad creative pipeline with DTC headline policy compliance validator.
+- https://github.com/contactsalehinahmedpolin-collab/dtc-profit-sprint-kit — DTC Profit-Per-Order CLI + Founder AI Skills Pack (CRO teardown, China sourcing wedge, Hormozi outbound QA).
 - https://github.com/contactsalehinahmedpolin-collab/sapphire-brain — Multi-agent operating brain for research, ICP verification, and state management.
 - https://github.com/contactsalehinahmedpolin-collab/Sales — Verified B2B sales pipeline and email verification toolkit.
