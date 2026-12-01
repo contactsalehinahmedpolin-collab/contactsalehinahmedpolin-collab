@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 make_mesh_card.py
-Renders the Autonomous Multi-Agent Swarm & Connectors Telemetry HUD SVG:
+Renders the Autonomous Multi-Agent Swarm &amp; Connectors Telemetry HUD SVG:
 - Connectors: Grok Bot, Claude 3.5, Codex / Antigravity, Telegram Control Room, Guangdong Sourcing
 - Animated flowing data pulses along connector lines
 - Realtime telemetry status and node operational metrics
@@ -98,34 +98,34 @@ def render():
     # Four Swarm Nodes
     nodes = [
         {
-            "name": "🧠 CLAUDE 3.5 SONNET",
-            "tag": "STRATEGY & BRAIN",
-            "desc": "Lead scoring, verified signals & sequence copywriting",
-            "stat": "Sync: Every 4h",
+            "name": "CLAUDE CODE",
+            "tag": "STRATEGY &amp; SKILLS",
+            "desc": "Lead scoring, verified signals &amp; autonomous skill pipelines",
+            "stat": "Skills: UGC + Ads + HR",
             "color": PURPLE,
             "delay": 0.1,
         },
         {
-            "name": "⚡ GROK BOT (X / LIN)",
-            "tag": "SIGNALS RADAR",
-            "desc": "Executive profiling, real-time trigger scans & intelligence",
-            "stat": "Radar: 24/7 Scan",
+            "name": "GROK BOT RADAR",
+            "tag": "SIGNALS ENGINE",
+            "desc": "Real-time founder profiling, trigger scans &amp; intel feeds",
+            "stat": "Radar: Always-On",
             "color": CYAN,
             "delay": 0.2,
         },
         {
-            "name": "🛠️ CODEX / AGY CORE",
-            "tag": "EXECUTION ENGINE",
-            "desc": "Telegram control room, tool orchestration & autonomous tasks",
-            "stat": "Latency: < 200ms",
+            "name": "CODEX &amp; AGY CORE",
+            "tag": "ZERO-TRUST OPS",
+            "desc": "Human approval gate, QA validator &amp; telemetry relays",
+            "stat": "Mode: Human-Approved",
             "color": GREEN,
             "delay": 0.3,
         },
         {
-            "name": "🏭 GUANGDONG MESH",
+            "name": "CHINA SOURCING",
             "tag": "SUPPLY CHAIN COGS",
-            "desc": "Factory-direct sourcing wedge & packaging margin expansion",
-            "stat": "Savings: 30-50%",
+            "desc": "Factory-direct product sourcing &amp; landed COGS modeling",
+            "stat": "Base: Shanghai, China",
             "color": GOLD,
             "delay": 0.4,
         },
@@ -155,7 +155,7 @@ def render():
             f'fill="url(#nodeGrad)" stroke="{FRAME}" stroke-width="1.2"/>'
             f'<rect x="{nx}" y="{node_y}" width="{node_w}" height="4" rx="2" fill="{n["color"]}"/>'
         )
-        
+
         # Node Header
         parts.append(
             f'<text x="{nx + 12}" y="{node_y + 24}" fill="{n["color"]}" font-size="11" font-weight="700">{n["name"]}</text>'
@@ -185,13 +185,13 @@ def render():
     parts.append(
         f'<text x="{PAD}" y="{footer_y}" font-size="10">'
         f'<tspan fill="{MUTED}">ARCHITECTURE: </tspan>'
-        f'<tspan fill="{ACCENT}">Shared-Brain Swarm (sapphire-brain)</tspan>'
+        f'<tspan fill="{ACCENT}">Sapphire OS + Shared Brain</tspan>'
         f'<tspan fill="{FRAME}">  |  </tspan>'
-        f'<tspan fill="{MUTED}">CHANNELS: </tspan>'
-        f'<tspan fill="{CYAN}">Telegram + 10 Warm Inboxes</tspan>'
+        f'<tspan fill="{MUTED}">SAFETY: </tspan>'
+        f'<tspan fill="{CYAN}">Approval Gate + QA Validator</tspan>'
         f'<tspan fill="{FRAME}">  |  </tspan>'
-        f'<tspan fill="{MUTED}">STATUS: </tspan>'
-        f'<tspan fill="{GREEN}">2 Autonomous Sprints Active</tspan>'
+        f'<tspan fill="{MUTED}">LICENSE: </tspan>'
+        f'<tspan fill="{GREEN}">MIT Open Source</tspan>'
         f'</text>'
     )
 

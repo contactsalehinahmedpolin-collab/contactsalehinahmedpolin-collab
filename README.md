@@ -1,145 +1,168 @@
 <!--
   =============================================================================
-  ⚡ SAPPHIRE PROFILE OS · AUTONOMOUS AI SWARMS & DTC REVENUE ENGINE
-  Designed & Engineered for Salehin Ahmed Polin (Founder @ Sapphire Lead)
+  ⚡ SAPPHIRE PROFILE OS · AUTONOMOUS AI SWARMS & DTC GROWTH ENGINEERING
+  Designed & Engineered for Salehin Ahmed Polin (Founder & CEO @ Sapphire Lead)
   Auto-rendered as animated SVGs and refreshed daily via GitHub Actions.
   =============================================================================
 -->
 
 <div align="center">
 
-<h3><code>polin@github ~ $ ./contributions.sh</code></h3>
-<img src="./contrib-heatmap.svg" width="860" alt="Contribution Heatmap" />
+<h3><code>polin@github ~ $ ./contributions.sh --live</code></h3>
+<img src="./contrib-heatmap.svg" width="860" alt="Salehin Ahmed Polin's GitHub contribution heatmap — auto-refreshed daily" />
+
+<br><br>
+
+<h3><code>polin@github ~ $ ./telemetry_stats.sh --real</code></h3>
+<img src="./stats.svg" width="860" alt="Salehin Ahmed Polin's live GitHub telemetry and monthly commit velocity" />
 
 <br><br>
 
 <h3><code>polin@sapphire ~ $ whoami</code></h3>
 <table>
   <tr>
-    <td valign="top"><img src="./polin-ascii.svg" width="370" alt="Salehin Ahmed Polin ASCII Portrait" /></td>
-    <td valign="top"><img src="./neofetch-card.svg" width="490" alt="Neofetch Terminal Specs Card" /></td>
+    <td valign="top"><img src="./polin-ascii.svg" width="370" alt="Salehin Ahmed Polin — self-typing ASCII portrait" /></td>
+    <td valign="top"><img src="./neofetch-card.svg" width="490" alt="Salehin Ahmed Polin — Neofetch Founder OS Specs" /></td>
+  </tr>
+</table>
+
+<br><br>
+
+<h3><code>polin@sapphire ~ $ ./featured_systems.sh --all</code></h3>
+<p><b>Flagship open-source systems, zero-trust AI agent safety gates, company OS infrastructure, and DTC growth engineering.</b></p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏛️ <a href="https://github.com/contactsalehinahmedpolin-collab/sapphire-os">sapphire-os</a></h4>
+      <p><b>Dependency-Free Company Operating System</b></p>
+      <p>Full-stack internal agency OS built on Node.js 24 &amp; SQLite with cookie auth, server-enforced RBAC, SSE live pulse, executive dashboards, and automated tests.</p>
+      <p><code>Node.js 24</code> · <code>SQLite</code> · <code>RBAC</code> · <code>SSE</code> · <code>Zero-Deps</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔐 <a href="https://github.com/contactsalehinahmedpolin-collab/outreach-approval-gate">outreach-approval-gate</a></h4>
+      <p><b>Zero-Trust Human-in-the-Loop AI Approval Server</b></p>
+      <p>Loopback-only approval web gate for autonomous outbound agents: constant-time 32-char URL token, rate-limited 6-digit PIN, HMAC cookies, and locked CSV state.</p>
+      <p><code>Python 3 Stdlib</code> · <code>Zero-Trust</code> · <code>AI Safety</code> · <code>HMAC</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛡️ <a href="https://github.com/contactsalehinahmedpolin-collab/ai-outreach-qa-pipeline">ai-outreach-qa-pipeline</a></h4>
+      <p><b>Deterministic Multi-Agent Outbound QA &amp; Deliverability Suite</b></p>
+      <p>Hard Python quality gates between AI copy generation and sending: compliance validator, cross-run dedupe, multi-inbox lane pacing, circuit breakers, and HTML dashboards.</p>
+      <p><code>Python</code> · <code>Quality Gates</code> · <code>Deliverability</code> · <code>Multi-Agent</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎯 <a href="https://github.com/contactsalehinahmedpolin-collab/verified-lead-engine">verified-lead-engine</a></h4>
+      <p><b>Verified B2B Lead Sourcing &amp; Runway Buffer Engine</b></p>
+      <p>Multi-stage lead controller featuring catch-all domain probing, email verification gates, cross-list deduplication indexes, and daily buffer runway math.</p>
+      <p><code>Python</code> · <code>Lead Verification</code> · <code>Dedupe</code> · <code>B2B Pipeline</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📡 <a href="https://github.com/contactsalehinahmedpolin-collab/jini-telemetry-hub">jini-telemetry-hub</a></h4>
+      <p><b>Real-Time Executive Telemetry &amp; KPI Synthesis Bridge</b></p>
+      <p>Unifies local SQLite operations databases, outbound send logs, and API health probes into zero-fabrication 1-page executive KPI briefings.</p>
+      <p><code>Python</code> · <code>SQLite</code> · <code>Telemetry</code> · <code>Executive Ops</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔒 <a href="https://github.com/contactsalehinahmedpolin-collab/macos-whatsapp-zero-trust-sentinel">macos-whatsapp-zero-trust-sentinel</a></h4>
+      <p><b>macOS Zero-Trust Messaging Storage Sentinel</b></p>
+      <p>Security auditor for autonomous AI-agent workstations that verifies local storage isolation and alerts via webhook if any script probes private messaging data.</p>
+      <p><code>Python</code> · <code>macOS Security</code> · <code>Zero-Trust</code> · <code>Audit</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📈 <a href="https://github.com/contactsalehinahmedpolin-collab/dtc-profit-sprint-kit">dtc-profit-sprint-kit</a></h4>
+      <p><b>DTC Profit-Per-Order &amp; China Sourcing Wedge Calculator</b></p>
+      <p>Unit-tested CLI &amp; library modeling DTC gross margin, contribution per order, break-even ROAS, and factory-direct China COGS compression.</p>
+      <p><code>Python CLI</code> · <code>Unit Economics</code> · <code>DTC Growth</code> · <code>Sourcing</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 <a href="https://github.com/contactsalehinahmedpolin-collab/apex-hr-sentinel-skill">apex-hr-sentinel-skill</a></h4>
+      <p><b>AI Agent Skill for Agency Accountability &amp; Velocity</b></p>
+      <p>Reusable Claude Code / Codex / Antigravity agent skill enforcing async standups, task velocity scoring, blocker escalation, and zero founder drag.</p>
+      <p><code>Claude Code</code> · <code>Codex</code> · <code>Agent Skill</code> · <code>Agency OS</code></p>
+    </td>
   </tr>
 </table>
 
 <br><br>
 
 <h3><code>polin@sapphire ~ $ ./inspect_swarms.sh --all-connectors</code></h3>
-<img src="./ai-mesh-card.svg" width="860" alt="Autonomous AI Swarms & Connectors Telemetry HUD" />
+<img src="./ai-mesh-card.svg" width="860" alt="Autonomous AI Swarms and Connectors Telemetry HUD" />
 
 <br><br>
 
-<h3><code>polin@sapphire ~ $ ./systems_built.sh --all</code></h3>
-<img src="./systems-card.svg" width="860" alt="Production Systems & Autonomous Infrastructure Built" />
+<h3><code>polin@sapphire ~ $ ./systems_built.sh --status=active</code></h3>
+<img src="./systems-card.svg" width="860" alt="Production Systems and Open-Source Infrastructure HUD" />
 
 <br><br>
 
-<h3><code>polin@sapphire ~ $ cat ~/.links</code></h3>
+<h3><code>polin@sapphire ~ $ ./tech_stack.sh</code></h3>
 <p>
-  <a href="https://salehinahmedpolin.com"><b>salehinahmedpolin.com</b></a> &nbsp;•&nbsp; 
-  <a href="https://sapphirelead.com"><b>sapphirelead.com</b></a> &nbsp;•&nbsp; 
-  <a href="https://linkedin.com/in/salehinahmedpolin"><b>LinkedIn</b></a> &nbsp;•&nbsp; 
-  <a href="https://youtube.com/@salehinahmedpolin"><b>YouTube</b></a> &nbsp;•&nbsp; 
-  <a href="https://medium.com/@salehinahmedpolin"><b>Medium</b></a> &nbsp;•&nbsp; 
-  <a href="mailto:contact.salehinahmedpolin@gmail.com"><b>Email</b></a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js_24-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js 24" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Claude_Code-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnu-bash&logoColor=white" alt="Shell" />
+</p>
+
+<br><br>
+
+<h3><code>polin@sapphire ~ $ ./links.sh</code></h3>
+<p><b>Founder &amp; CEO at <a href="https://sapphirelead.com">Sapphire Lead</a> · Based in Shanghai, China · AI Systems &amp; DTC Growth Operator</b></p>
+
+<p>
+  <a href="https://salehinahmedpolin.com"><img src="https://img.shields.io/badge/Website-salehinahmedpolin.com-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="Website" /></a>
+  <a href="https://sapphirelead.com"><img src="https://img.shields.io/badge/Agency-Sapphire_Lead-1d4ed8?style=for-the-badge&logo=vercel&logoColor=white" alt="Sapphire Lead" /></a>
+  <a href="https://linkedin.com/in/salehinahmedpolin"><img src="https://img.shields.io/badge/LinkedIn-salehinahmedpolin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://youtube.com/@salehinahmedpolin"><img src="https://img.shields.io/badge/YouTube-salehinahmedpolin-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://medium.com/@salehinahmedpolin"><img src="https://img.shields.io/badge/Medium-Writing-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="mailto:contact.salehinahmedpolin@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_Touch-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
 
 ---
 
-## 🏛️ Definitive Entity & Knowledge Graph (AEO / GEO / SEO)
+## 🏛️ Entity Overview & Machine-Readable Knowledge Graph (AEO / GEO / SEO)
 
 > ### **Who is Salehin Ahmed Polin?**
-> **Salehin Ahmed Polin** is a growth strategist, e-commerce operator, and the founder of **Sapphire Lead**. He specializes in D2C growth systems, autonomous multi-agent AI swarms, and global product sourcing, connecting Asian manufacturing leverage with direct-to-consumer store optimization. Known for his *"Profit Per Order"* framework and free 2-minute store teardowns, he helps founders eliminate margin leaks between the factory floor and online checkout.
-
-```
-+--------------------------------------------------------------------------------------------------+
-|                                    TRI-SEARCH DOMINANCE RADAR                                    |
-+--------------------+------------------------------+----------------------------------------------+
-| LAYER              | TARGET ENGINES               | CORE MECHANISM & IMPACT                      |
-+--------------------+------------------------------+----------------------------------------------+
-| SEO (Search)       | Google, Bing                 | Schema.org JSON-LD Knowledge Graph, #1 Rank  |
-| GEO (Generative)   | Perplexity, SearchGPT, Gemini| Citational primary stats (60+ audits, -40%)  |
-| AEO (Answer)       | Google AI Overviews, Siri    | Position 0 definitive answer paragraph above |
-+--------------------+------------------------------+----------------------------------------------+
-```
-
----
-
-## ⚡ Production Systems & Repositories
-
-| Repository / System | Architecture & Role | Stack & Connectors | Operational Status |
-|:---|:---|:---|:---:|
-| 🧠 [`sapphire-brain`](https://github.com/contactsalehinahmedpolin-collab/sapphire-brain) | **Multi-Agent Super Brain**: Autonomous lead scoring, ICP verification & state machine | Claude 3.5 Sonnet, Grok Bot, Codex, Antigravity SDK | `ACTIVE • 4h Sync` |
-| ⚡ [`Sales`](https://github.com/contactsalehinahmedpolin-collab/Sales) | **Sales Pipeline OS**: Verified B2B pipeline, follow-up cadence & CRM tracking | Python, JSON state, automated sequences | `PRODUCTION` |
-| 🤖 `jinny-sl` | **Telegram Control Room**: Event-driven bot command center & internal CRM dashboard | Telegram Bot API, Python, Webhook Relays | `ONLINE • 24/7/365` |
-| 🤖 `OpenBot Cluster` | **Autonomous Brand OS**: 10 persistent agents managing operations, content & revenue | Multi-agent runtime, SQLite, shared state | `10 NODES ACTIVE` |
-| 🏭 `Guangdong Sourcing Wedge` | **Supply Chain Margin Expansion**: Factory-direct Dongguan & Shenzhen manufacturing | Direct factory BOMs, freight consolidation | `-30% to -50% COGS` |
-| 📈 `DTC Profit Sprint` | **Direct-Response Growth**: Mobile checkout drawers, VSL funnels & retention loops | Next.js, Shopify, Meta API, Klaviyo | `60+ Audited` |
-
----
-
-## 🤖 The 10-Agent Autonomous Brand Operating System
-
-```
-                         +-----------------------------------+
-                         |   SAPPHIRE LEAD MONEY MAKER       |
-                         |   (Executive Commander & Strategy)|
-                         +-----------------+-----------------+
-                                           |
-        +----------------------------------+----------------------------------+
-        |                                  |                                  |
-+-------v---------+              +---------v-------+                +---------v-------+
-|   INTEL AGENT   |              | CONTENT ENGINE  |                |   ART MACHINE   |
-| (AEO/GEO Radar) |              | (Viral Flywheel)|                | (3D & Graphics) |
-+-------+---------+              +---------+-------+                +---------+-------+
-        |                                  |                                  |
-+-------v---------+              +---------v-------+                +---------v-------+
-| REVENUE ENGINE  |              |   OPS MACHINE   |                | FACTORY AUDITOR |
-| (Client Sales)  |              | (Deliverables)  |                | (-40% Unit COGS)|
-+-------+---------+              +---------+-------+                +---------+-------+
-        |                                  |                                  |
-+-------v---------+              +---------v-------+                          |
-| FUNNEL ARCHITECT|              | COMMUNITY ENGINE|                          |
-| (CRO & VSLs)    |              | (Retention & DM)|                          |
-+-----------------+              +-----------------+                          |
-        |                                                                     |
-        +-----------------------------> <-------------------------------------+
-                                       |
-                         +-------------v-------------+
-                         |      SAPPHIRE BRAND       |
-                         | (Global Eyewear & Story)  |
-                         +---------------------------+
-```
-
----
+> **Salehin Ahmed Polin** ("Polin") is the Founder &amp; CEO of **Sapphire Lead**, based in **Shanghai, China**. He builds autonomous multi-agent AI operations systems, direct-to-consumer (DTC) supplement &amp; consumer-product growth engines, and China factory-direct product sourcing pipelines connecting manufacturing margin expansion with high-converting e-commerce acquisition.
 
 <details>
-<summary><b>⚡ Deep Architecture & Factory-to-Consumer Mechanism</b></summary>
+<summary><b>🤖 Additional Repositories &amp; Shared Co-Founder Ecosystem</b></summary>
 
 <br>
 
-* **Core Venture**: **Sapphire Lead** (Founded by **Salehin Ahmed Polin**). Operational headquarters across Guangdong, China &amp; Dhaka, Bangladesh.
-* **The Growth Engine**: The 30-Day "Profit Sprint". We build modern high-converting direct-response funnels, mobile checkout drawers, Meta/VSL creative engines, advertorial bridge pages, and automated 30/60-day email/SMS reorder flows.
-* **The Guangdong Sourcing Wedge**: Factory-direct manufacturing across Guangdong (bottles, blister cards, pumps, dropper pipettes, pouches, and custom formulation). Slashing 30% to 50% off physical unit COGS—those savings completely fund the growth sprint (**"The Full Loop"**).
-* **Multi-Agent Swarm Connectors**:
-  * 🧠 **Claude 3.5 Sonnet**: Strategic research, ICP scoring, verified signal evaluation &amp; high-converting sequence copywriting.
-  * ⚡ **Grok Bot**: Real-time X and LinkedIn intelligence radar, tracking decision makers and buying signals.
-  * 🛠️ **Codex &amp; Antigravity SDK**: Autonomous tool runner, Telegram control room relay &amp; automated CRM synchronization.
-  * 🔄 **Shared Brain (`sapphire-brain`)**: Single source of truth connecting autonomous schedulers, lead queues, and live telemetry.
+- 🧠 [`sapphire-brain`](https://github.com/contactsalehinahmedpolin-collab/sapphire-brain) — Autonomous multi-agent operating brain for B2B research, ICP verification, and state management.
+- ⚡ [`Sales`](https://github.com/contactsalehinahmedpolin-collab/Sales) — Verified B2B sales pipeline toolkit with email verification and qualification utilities.
+- 🤝 **Co-Founder Engineering Stack (Sapphire Lead CTO)**: Collaborating with Co-Founder &amp; CTO [Sheikh Rayat Karim (`@karimzzy68-dotcom`)](https://github.com/karimzzy68-dotcom) across UGC video factories, static ad creative pipelines, voice sales agents, and DTC landing systems.
 </details>
 
 <details>
-<summary><b>🤖 Machine-Readable Endpoints for AI Agents &amp; Crawlers</b></summary>
+<summary><b>📡 Machine-Readable Endpoints for AI Agents &amp; Crawlers</b></summary>
 
 <br>
 
-* **LLM Context (`/llms.txt`)**: [`llms.txt`](./llms.txt) — Standardized AI agent context file for Perplexity, SearchGPT, Claude &amp; Gemini.
-* **Schema Knowledge Graph (`/knowledge-graph.json`)**: [`knowledge-graph.json`](./knowledge-graph.json) — Schema.org JSON-LD Person &amp; Organization entity graph.
+- **LLM Context (`/llms.txt`)**: [`llms.txt`](./llms.txt) — Standardized AI agent context file for Perplexity, ChatGPT Search, Claude, and Gemini.
+- **Schema Knowledge Graph (`/knowledge-graph.json`)**: [`knowledge-graph.json`](./knowledge-graph.json) — Schema.org JSON-LD Person &amp; Organization entity graph.
 </details>
 
 <br>
 
 <p align="center">
-  <sub>All cards rendered via standalone animated SVGs • Auto-refreshed daily at 06:17 UTC • Machine-readable AI context enabled via <a href="./llms.txt">llms.txt</a></sub>
+  <sub>Rendered via standalone animated SVGs • Auto-refreshed daily via GitHub Actions at 06:17 UTC • Zero invented stats • Machine-readable context via <a href="./llms.txt">llms.txt</a></sub>
 </p>
