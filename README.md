@@ -166,7 +166,7 @@
   <a href="https://linkedin.com/in/salehinahmedpolin"><img src="https://img.shields.io/badge/LinkedIn-salehinahmedpolin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://youtube.com/@salehinahmedpolin"><img src="https://img.shields.io/badge/YouTube-salehinahmedpolin-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://medium.com/@salehinahmedpolin"><img src="https://img.shields.io/badge/Medium-Writing-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="mailto:linkedin.com/in/salehin-ahmed-polin"><img src="https://img.shields.io/badge/Email-Get_in_Touch-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/salehin-ahmed-polin"><img src="https://img.shields.io/badge/LinkedIn-Get_in_Touch-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
