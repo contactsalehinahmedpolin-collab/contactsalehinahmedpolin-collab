@@ -183,8 +183,6 @@
 
 <br>
 
-- 🧠 [`sapphire-brain`](https://github.com/contactsalehinahmedpolin-collab/sapphire-brain) — Autonomous multi-agent operating brain for B2B research, ICP verification, and state management.
-- ⚡ [`Sales`](https://github.com/contactsalehinahmedpolin-collab/Sales) — Verified B2B sales pipeline toolkit with email verification and qualification utilities.
 - 🤝 **Co-Founder Engineering Stack (Sapphire Lead CTO)**: Collaborating with Co-Founder &amp; CTO [Sheikh Rayat Karim (`@karimzzy68-dotcom`)](https://github.com/karimzzy68-dotcom) across UGC video factories, static ad creative pipelines, voice sales agents, and DTC landing systems.
 </details>
 

@@ -15,7 +15,7 @@ git remote remove origin 2>/dev/null || true
 git remote add origin "$REMOTE_URL"
 
 echo "[1/3] Compiling animated terminal SVG suite..."
-"/Users/salehinahmed/Downloads/JINNY SL/.venv/bin/python3" scripts/build_all.py
+python3 scripts/build_all.py
 
 echo ""
 echo "[2/3] Staging and committing changes..."
